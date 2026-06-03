@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Update Subscription</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="planbody">
+
+<div class="container">
+
+<h1>Update Subscription Plan</h1>
+
+<!-- SMALL FORM BOX -->
+<div class="form-box">
+
+<input type="hidden" id="editId">
+
+<input type="text"
+id="editPlanname"
+placeholder="Plan Name">
+
+<br><br>
+
+<input type="number"
+id="editMonthlyprice"
+placeholder="Monthly Price">
+
+<br><br>
+
+<input type="text"
+id="editVideoquality"
+placeholder="Video Quality">
+
+<br><br>
+
+<input type="number"
+id="editScreens"
+placeholder="Number Of Screens">
+
+<br><br>
+
+<input type="text"
+id="editStatus"
+placeholder="Subscription Status">
+
+<br><br>
+
+<button onclick="updatePlan()">
+
+Update Plan
+
+</button>
+
+<br><br>
+
+<button onclick="deletePlan()">
+
+Delete Plan
+
+</button>
+
+<br><br>
+
+<button onclick="goBack()">
+
+Back To Plans
+
+</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+
+function goBack()
+{
+    window.location.href = "plans.html";
+}
+
+</script>
+
+</body>
+</html>

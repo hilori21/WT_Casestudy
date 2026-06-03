@@ -1,0 +1,134 @@
+body{
+    margin:0;
+    font-family:Arial;
+}
+
+/* ⚫ Background (BLACK + RED THEME) */
+.planbody{
+    background:linear-gradient(
+    to right,
+    #000000,
+    #1a0000,
+    #ff1e1e
+    );
+
+    min-height:100vh;
+}
+
+/* 📦 Container */
+.container{
+    width:90%;
+    margin:auto;
+    margin-top:30px;
+    background-color:#0d0d0d;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0px 0px 25px rgba(255,0,0,0.4);
+    color:white;
+}
+
+/* 🏷 Heading */
+.container h1{
+    text-align:center;
+    color:#ff1e1e;
+}
+
+/* ✍ Inputs + Dropdown */
+input,
+select{
+    width:95%;
+    padding:12px;
+    border-radius:8px;
+    border:1px solid #ff1e1e;
+    font-size:15px;
+    background-color:#111;
+    color:white;
+}
+
+/* 🔘 Buttons */
+button{
+    background:linear-gradient(
+    to right,
+    #000000,
+    #ff1e1e
+    );
+
+    color:white;
+    border:none;
+    padding:12px 22px;
+    border-radius:25px;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:bold;
+}
+
+button:hover{
+    transform:scale(1.05);
+    transition:0.3s;
+}
+
+/* 📊 TABLE */
+table{
+    width:85%;
+    margin:25px auto;
+    border-collapse:collapse;
+    background-color:#0d0d0d;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0px 0px 20px rgba(255,0,0,0.3);
+    color:white;
+    border:1px solid rgba(255,0,0,0.2);
+}
+
+/* 🔹 CELLS */
+th, td{
+    padding:12px 6px;
+    text-align:center;
+    font-size:15px;
+    border:1px solid rgba(255,0,0,0.15);
+    white-space:nowrap;
+}
+
+/* 📌 HEADER */
+th{
+    background:linear-gradient(
+    to right,
+    #1a0000,
+    #ff1e1e
+    );
+
+    color:white;
+    font-size:15px;
+}
+
+/* 🎯 ROWS */
+tr:nth-child(even){
+    background-color:#111;
+}
+
+tr:nth-child(odd){
+    background-color:#0d0d0d;
+}
+
+tr:hover{
+    background-color:#2a0000;
+    transition:0.3s;
+}
+
+/* ➖ Divider */
+hr{
+    margin-top:30px;
+    margin-bottom:30px;
+}
+
+/* 🎯 NEW: SMALL ADD SUBSCRIPTION BOX */
+.form-box{
+    width: 100%;
+    max-width: 450px;   /* 👈 makes form box smaller */
+    margin: 0 auto 30px auto;
+}
+.form-box{
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto 30px auto;
+}

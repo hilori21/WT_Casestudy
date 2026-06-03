@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Manage Subscription</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="planbody">
+
+<div class="container">
+
+<h1>Manage Subscription Plans</h1>
+
+<h2>Add Subscription</h2>
+
+<!-- SMALL FORM BOX -->
+<div class="form-box">
+
+<!-- PLAN DROPDOWN -->
+<select id="planname">
+<option value="">Select Plan</option>
+<option value="Basic">Basic</option>
+<option value="Standard">Standard</option>
+<option value="Premium">Premium</option>
+<option value="Mobile">Mobile</option>
+<option value="Family">Family</option>
+</select>
+
+<br><br>
+
+<!-- AUTO PRICE FIELD -->
+<input type="number"
+id="monthlyprice"
+placeholder="Monthly Price"
+readonly>
+
+<br><br>
+
+<input type="text"
+id="videoquality"
+placeholder="Video Quality">
+
+<br><br>
+
+<input type="number"
+id="screens"
+placeholder="Number Of Screens">
+
+<br><br>
+
+<input type="text"
+id="status"
+placeholder="Subscription Status">
+
+<br><br>
+
+<button onclick="addPlan()">Add Plan</button>
+
+</div>
+
+<hr>
+
+<h2>Current Subscription Plans</h2>
+
+<table border="1">
+
+<thead>
+
+<tr>
+<th>ID</th>
+<th>Plan</th>
+<th>Price</th>
+<th>Quality</th>
+<th>Screens</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+
+</thead>
+
+<tbody id="list"></tbody>
+
+</table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
